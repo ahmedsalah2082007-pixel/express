@@ -1,6 +1,7 @@
 # express
 
 // part 1::
+
 // 1.) Event loop : decides when callbacks can be executed, while the Main Thread actually executes them 
 
 // 2.)  Libuv : libuv is a cross-platform C library used by Nodejs.
